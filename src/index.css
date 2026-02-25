@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@font-face {
+     font-family: "Okra";
+     src: url(https://cdn.grofers.com/assets/web/assets/Okra-Regular.woff2) format("woff2"), url(https://cdn.grofers.com/assets/web/assets/Okra-Regular.woff) format("woff"), url(https://cdn.grofers.com/assets/web/assets/Okra-Regular.ttf) format("truetype");
+     font-style: normal;
+     font-weight: normal;
+     font-display: swap;
+}
+
+* {
+     font-family: "Okra";
+}
